@@ -1,6 +1,6 @@
 {
  "task": "trimer",
- "episodes": 16,
+ "episodes": 200,
  "eval_seed": 845319,
  "backend": "hybrid",
  "horizon": 18,
@@ -8,43 +8,43 @@
  "lambda_action": 0.001,
  "summary": {
   "policy": {
-   "completion": 0.8125,
-   "damage": 0.1875,
-   "accuracy_pct": 91.66666666666667,
-   "exposure": 5.875,
-   "actions": 3.125
+   "completion": 0.93,
+   "damage": 0.07,
+   "accuracy_pct": 96.83333333333331,
+   "exposure": 5.55,
+   "actions": 2.91
   },
   "random": {
-   "completion": 0.0625,
+   "completion": 0.04,
    "damage": 0.625,
-   "accuracy_pct": 35.41666666666667,
-   "exposure": 17.8125,
-   "actions": 9.4375
+   "accuracy_pct": 33.5,
+   "exposure": 18.74,
+   "actions": 9.605
   },
   "greedy": {
-   "completion": 0.875,
-   "damage": 0.125,
-   "accuracy_pct": 93.75,
-   "exposure": 5.75,
-   "actions": 5.75
+   "completion": 0.73,
+   "damage": 0.22,
+   "accuracy_pct": 88.33333333333331,
+   "exposure": 6.24,
+   "actions": 6.24
   },
   "dose_aware": {
-   "completion": 0.75,
-   "damage": 0.25,
-   "accuracy_pct": 89.58333333333334,
-   "exposure": 5.875,
-   "actions": 2.875
+   "completion": 0.88,
+   "damage": 0.12,
+   "accuracy_pct": 95.16666666666669,
+   "exposure": 5.0,
+   "actions": 2.435
   },
   "planner": {
-   "completion": 0.8125,
-   "damage": 0.1875,
-   "accuracy_pct": 91.66666666666667,
-   "exposure": 6.375,
-   "actions": 3.0
+   "completion": 0.935,
+   "damage": 0.065,
+   "accuracy_pct": 97.0,
+   "exposure": 6.055,
+   "actions": 2.755
   }
  },
- "decisions": 50,
- "mean_states": 1771.0,
- "mean_decision_s": 0.856257038116455,
- "wall_s": 52.5
+ "decisions": 582,
+ "mean_states": 1770.585910652921,
+ "mean_decision_s": 0.8710595119450101,
+ "wall_s": 543.8
 }
